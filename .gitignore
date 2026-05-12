@@ -1,0 +1,24 @@
+# Rust build artifacts
+/rust-crypto/target/
+Cargo.lock
+
+# C# build artifacts
+/chat-app/bin/
+/chat-app/obj/
+/chat-app/publish/
+
+# IDEs and editors
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Misc
+*.log
+*.tmp
