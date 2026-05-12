@@ -1,24 +1,14 @@
-# Rust build artifacts
-/rust-crypto/target/
-Cargo.lock
+# Артефакты сборки Rust
+rust-crypto/target/
 
-# C# build artifacts
-/chat-app/bin/
-/chat-app/obj/
-/chat-app/publish/
+# Артефакты сборки .NET
+chat-app/bin/
+chat-app/obj/
+chat-app/publish/
 
-# IDEs and editors
-.vscode/
-.vs/
-*.swp
-*.swo
-*~
+# Бинарные файлы (собираются локально)
+chat-app/librust_crypto.so
+
+# Системные файлы
 .DS_Store
-
-# Environment
-.env
-.env.local
-
-# Misc
-*.log
-*.tmp
+*.user
