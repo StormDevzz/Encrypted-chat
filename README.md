@@ -254,3 +254,4 @@ dotnet publish chat-app -c Release -o chat-app/publish
 ---
 
 **Вопросы?** Проверьте логи консоли — приложение выводит подробную информацию о каждом событии.
+# Encrypted-chat
